@@ -1,5 +1,6 @@
 # Table of Contents
-1. [My Topic Title](#)
+1. [My Topic Title](#heading-1)
+2. [My Topic Subtitle](#sample-heading-2)
 
 
 # Heading 1
@@ -13,7 +14,8 @@ Here is my text.
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 ![](https://github.com/Bineeta24/Helloworld/blob/main/technical.jpg)
-## Heading 2
+
+## Sample Heading 2
 
 ### Heading 3
 
